@@ -1,0 +1,9 @@
+# InsightLab runtime dependencies (versions verified together locally).
+# Streamlit Community Cloud installs this file automatically.
+# Keep streamlit pinned: the stylesheet targets its widget DOM, which can
+# change between minor releases. Run the test suite after any upgrade.
+streamlit==1.58.0
+pandas==3.0.3
+numpy==2.4.6
+plotly==6.7.0
+openpyxl==3.1.5

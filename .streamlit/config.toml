@@ -1,0 +1,20 @@
+# Shared theme for local development and Streamlit Community Cloud.
+# The custom CSS in insightlab/theme.py builds on these colors.
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "Inter, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+headingFont = "Inter, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+baseRadius = "12px"
+buttonRadius = "11px"
+borderColor = "#E4ECF5"
+
+[server]
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false

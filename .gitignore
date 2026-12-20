@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local-only working files and editor settings
+.tmp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit / environment secrets must stay local
+.streamlit/secrets.toml
+.env
+
+# Local exports
+exports/
+*.log
