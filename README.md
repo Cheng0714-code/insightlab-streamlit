@@ -2,6 +2,8 @@
 
 一个用 [Streamlit](https://streamlit.io/) 构建的中文 Web 数据分析应用：上传自己的 CSV / XLSX，或直接使用内置零售示例，在同一处完成**清洗、筛选、探索、相关性分析、质量检查与明细导出**。
 
+> **在线体验（已部署）**：[https://insightlabcheng0714.streamlit.app](https://insightlabcheng0714.streamlit.app) ｜ **源码**：[cheng0714-code/insightlab-streamlit](https://github.com/cheng0714-code/insightlab-streamlit)
+
 ![InsightLab 经营总览](assets/overview.png)
 
 > 内置的 `data/retail_sales.csv` 是为演示而生成的合成数据，不代表真实业务。
@@ -140,3 +142,5 @@ python scripts/generate_sample_data.py
 完整的逐步教程、Git 命令、首次部署设置、更新流程与故障排查见 **[DEPLOYMENT.md](DEPLOYMENT.md)**。
 
 最短路径：把整个项目推送到 GitHub 的公开仓库 → 登录 [share.streamlit.io](https://share.streamlit.io) → **Create app** → 选择仓库、分支 `main`、入口文件 `app.py` → 在 Advanced settings 选择 Python 3.12 → **Deploy**。应用不需要任何 API Key 或 Secrets 即可运行。
+
+本仓库已按这条路径实际部署并上线到 [insightlabcheng0714.streamlit.app](https://insightlabcheng0714.streamlit.app)。如果你把项目复制到自己的账号，请把仓库、分支和子域名换成你自己的；详细对照见 [本次实际部署记录](DEPLOYMENT.md#9-本次实际部署记录)。

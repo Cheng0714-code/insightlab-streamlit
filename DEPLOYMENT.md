@@ -2,6 +2,8 @@
 
 这份教程按“本地可运行 → 推送到 GitHub → 在 Streamlit Community Cloud 创建公开应用”的顺序操作。不需要服务器、Docker、域名或 API Key。
 
+> **参考实例已上线**：[https://insightlabcheng0714.streamlit.app](https://insightlabcheng0714.streamlit.app)，源码在 [cheng0714-code/insightlab-streamlit](https://github.com/cheng0714-code/insightlab-streamlit)。下面的命令使用占位符，方便你换成自己的 GitHub 用户名和仓库；本次真实部署的参数与验收记录见[第 9 节](#9-本次实际部署记录)。
+
 > 本文参考 Streamlit 官方文档（2026 年访问）：[Deploy your app](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)、[File organization](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/file-organization)、[App dependencies](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies)、[Streamlit Community Cloud status](https://docs.streamlit.io/deploy/streamlit-community-cloud/status)。平台按钮文字可能随版本略有调整，以官方控制台为准。
 
 ## 0. 部署前准备
@@ -185,6 +187,12 @@ git push
 
 做到这里，你就完成了从 Streamlit 应用代码 → GitHub 仓库 → Streamlit Community Cloud 公网应用的完整流程。
 
----
+## 9. 本次实际部署记录
 
-**本地交付说明**：本次生成项目的环境没有安装 Git，因此没有在此环境中创建 GitHub 仓库、推送或访问托管平台。上面的命令与设置供你用自己的 GitHub 账号执行；所有应用功能均已通过本地 Streamlit 服务器与自动化测试验证。
+- **GitHub 仓库**：[cheng0714-code/insightlab-streamlit](https://github.com/cheng0714-code/insightlab-streamlit)，公开仓库，代码在 `main` 分支。
+- **线上应用**：[https://insightlabcheng0714.streamlit.app](https://insightlabcheng0714.streamlit.app)。
+- **官方部署表单**：Repository `cheng0714-code/insightlab-streamlit`；Branch `main`；Main file path `app.py`；App URL `insightlabcheng0714`（尝试带连字符的名称时校验未通过，改用纯小写字母和数字后显示 Domain is available）；Advanced settings 保持默认，未添加 Secrets。
+- **结果**：在 Streamlit Community Cloud 官方界面点击 **Deploy** 后跳转到新应用；首次构建完成后，浏览器中已实际加载「InsightLab · 数据分析工作台」的**经营总览**，显示 878 行、15 个字段，销售额约 116.8 万、利润约 46.2 万、订单数 878，随后对公网地址的 HTTP 探测返回 200。
+- **以后更新**：在本目录修改、测试、提交后执行 `git push`；Cloud 会跟随 `main` 的推送重新运行。因为这是公开演示实例，请只使用合成或可公开的数据。
+
+> 说明：上面的上线结果来自真实官方界面的部署与观察；应用功能与自动化测试此前已在本地验证。私有仓库、额外访问控制、自定义域名与 Secrets 不属于本次交付范围。
